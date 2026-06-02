@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SenaApp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo">
+    <span class="logo-icon">S</span>
+    SenaApp
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#">Inicio</a></li>
+    <li>
+      <a href="#">
+        Cursos
+        <svg width="12" height="12" fill="currentColor" viewBox="0 0 20 20"><path d="M5 7l5 5 5-5"/></svg>
+      </a>
+    </li>
+  </ul>
+
+  <div class="search-bar">
+    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+    </svg>
+    ¿Que quieres aprender?
+  </div>
+
+  <div class="nav-right">
+    <a href="#" class="nav-links" style="list-style:none; display:flex; gap:1.5rem; text-decoration:none; color:var(--navy); font-weight:500; font-size:.9rem; align-items:center;">
+      Paginas ▾
+    </a>
+    <a href="#" class="btn-primary">Empezar</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-illustration">
+    <svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg">
+      <rect x="30" y="200" width="80" height="80" rx="4" fill="#E5E9F2"/>
+      <rect x="110" y="160" width="80" height="120" rx="4" fill="#D6DCF0"/>
+      <rect x="190" y="120" width="80" height="160" rx="4" fill="#C7CEEA"/>
+      <rect x="270" y="80"  width="80" height="200" rx="4" fill="#B8C0E3"/>
+
+      <line x1="30"  y1="200" x2="110" y2="200" stroke="#A0AABB" stroke-width="1.5"/>
+      <line x1="110" y1="160" x2="190" y2="160" stroke="#A0AABB" stroke-width="1.5"/>
+      <line x1="190" y1="120" x2="270" y2="120" stroke="#A0AABB" stroke-width="1.5"/>
+      <line x1="270" y1="80"  x2="350" y2="80"  stroke="#A0AABB" stroke-width="1.5"/>
+
+      <rect x="145" y="95" width="28" height="38" rx="8" fill="#1E2B4A"/>
+      <circle cx="159" cy="82" r="16" fill="#1E2B4A"/>
+      <path d="M145 78 Q159 66 173 78" fill="#1E2B4A" stroke="none"/>
+      <path d="M145 103 Q125 118 118 130" stroke="#1E2B4A" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <path d="M173 103 Q185 100 205 108" stroke="#1E2B4A" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <path d="M153 133 L148 165 L140 185" stroke="#1E2B4A" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <path d="M165 133 L170 158" stroke="#1E2B4A" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <ellipse cx="138" cy="187" rx="12" ry="5" fill="#1E2B4A"/>
+      <ellipse cx="172" cy="160" rx="10" ry="5" fill="#1E2B4A"/>
+
+      <g transform="rotate(-30 185 120)">
+        <rect x="185" y="70" width="16" height="90" rx="3" fill="#FBBF24"/>
+        <polygon points="185,160 201,160 193,182" fill="#F5D79E"/>
+        <polygon points="187,172 199,172 193,182" fill="#374151"/>
+        <rect x="185" y="66" width="16" height="8" rx="2" fill="#9CA3AF"/>
+        <rect x="187" y="62" width="12" height="6" rx="2" fill="#F87171"/>
+        <rect x="188" y="74" width="3" height="60" rx="2" fill="rgba(255,255,255,0.25)"/>
+        <line x1="205" y1="180" x2="215" y2="175" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+        <line x1="207" y1="186" x2="220" y2="186" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+        <line x1="205" y1="192" x2="215" y2="197" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="hero-text">
+    <h1>desbloquea tus<br><span>habilidades.</span></h1>
+    <p>Con nuestra plataforma, puedes cuantificar tus habilidades, crecer en tu puesto y mantenerte al día en temas cruciales.</p>
+    <div class="hero-actions">
+      <a href="#" class="btn-primary">Iniciar una prueba gratuita</a>
+      <button class="play-btn">
+        <span class="play-circle">▶</span>
+        como funciona
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="programs">
+  <div class="section-header">
+    <h2>Descubre nuestros programas más nuevos y populares.</h2>
+    <a href="#" class="see-all">Ver todos los programas ›</a>
+  </div>
+
+  <div class="cards-scroll">
+
+    <div class="prog-card blue">
+      <div>
+        <p class="prog-tag">NUEVO</p>
+        <h3>Computación en la nube</h3>
+      </div>
+      <div class="prog-deco"></div>
+      <a href="#" class="read-now">Leer ahora</a>
+    </div>
+
+    <div class="prog-card dark">
+      <div>
+        <p class="prog-tag">PYTHON</p>
+        <h3>Novedades de Python 3.7.2</h3>
+      </div>
+      <div class="prog-deco"></div>
+      <a href="#" class="read-now">Leer ahora</a>
+    </div>
+
+    <div class="prog-card teal">
+      <div>
+        <p class="prog-tag">TOOLING</p>
+        <h3>Construye un servidor de pruebas</h3>
+      </div>
+      <div class="prog-deco"></div>
+      <a href="#" class="read-now">Leer ahora</a>
+    </div>
+
+    <div class="prog-card indigo">
+      <div>
+        <p class="prog-tag">JAVASCRIPT</p>
+        <h3>Laravel, Vue and SPAs</h3>
+      </div>
+      <div class="prog-deco"></div>
+      <a href="#" class="read-now">Leer ahora</a>
+    </div>
+
+    <div class="prog-card purple">
+      <div>
+        <p class="prog-tag">POPULAR</p>
+        <h3>Inteligencia artificial</h3>
+      </div>
+      <div class="prog-deco"></div>
+      <a href="#" class="read-now">Leer ahora</a>
+    </div>
+
+    <div class="prog-card navy">
+      <div>
+        <p class="prog-tag">PHP</p>
+        <h3>Términos de programación explicados</h3>
+      </div>
+      <div class="prog-deco"></div>
+      <a href="#" class="read-now">Leer ahora</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ───────────────── COURSES ───────────────── -->
+<section class="courses">
+  <div class="section-header">
+    <h2>Descubre tu programa ideal en nuestros cursos.</h2>
+  </div>
+
+  <div class="course-grid">
+
+    <div class="course-card">
+      <div class="course-thumb py">
+        <span class="badge bestseller">Bestseller</span>
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text y="55" font-size="54" fill="rgba(255,255,255,0.5)" font-family="serif">🐍</text>
+        </svg>
+        <div style="position:absolute;bottom:8px;left:12px;display:flex;align-items:center;gap:.3rem;">
+          <span class="stars">★★★★★</span>
+          <span style="font-size:.75rem;color:#fff;opacity:.9;">4.91 (1.5k+ reviews)</span>
+        </div>
+      </div>
+      <div class="course-info">
+        <p class="course-cat">Codigo</p>
+        <h3>Curso intensivo completo de Python: Pasa de principiante a experto en Python.</h3>
+        <div class="course-meta">
+          <div class="avatars"><span class="av"></span><span class="av"></span></div>
+          <span>📋 10 Lecciones</span>
+          <span>⏱ 3h 25m</span>
+        </div>
+        <div class="course-footer">
+          <div>
+            <p class="price-old">$114.99</p>
+            <p class="price-new">$99.99</p>
+          </div>
+          <a href="#" class="btn-primary" style="font-size:.8rem;padding:.4rem .9rem;">Preview</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="course-card">
+      <div class="course-thumb ai">
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="40" r="30" stroke="rgba(255,255,255,0.4)" stroke-width="3"/>
+          <path d="M25 40 Q40 10 55 40 Q40 70 25 40Z" fill="rgba(255,255,255,0.25)"/>
+        </svg>
+        <div style="position:absolute;bottom:8px;left:12px;display:flex;align-items:center;gap:.3rem;">
+          <span class="stars">★★★★★</span>
+          <span style="font-size:.75rem;color:#fff;opacity:.9;">4.95 (1k+ reviews)</span>
+        </div>
+      </div>
+      <div class="course-info">
+        <p class="course-cat">Diseño e ilustración</p>
+        <h3>Desde el principio: Adobe Illustrator para principiantes</h3>
+        <div class="course-meta">
+          <div class="avatars"><span class="av"></span><span class="av"></span></div>
+          <span>📋 8 lecciones</span>
+          <span>⏱ 7h 59m</span>
+        </div>
+        <div class="course-footer">
+          <div>
+            <p class="price-old">$129.99</p>
+            <p class="price-new">$119.99</p>
+          </div>
+          <a href="#" class="btn-primary" style="font-size:.8rem;padding:.4rem .9rem;">Preview</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="course-card">
+      <div class="course-thumb vue">
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="40,10 65,55 15,55" stroke="rgba(255,255,255,0.5)" stroke-width="3" fill="none"/>
+          <polygon points="40,25 55,55 25,55" fill="rgba(255,255,255,0.15)"/>
+        </svg>
+        <span class="badge featured">Featured</span>
+        <div style="position:absolute;bottom:8px;left:12px;display:flex;align-items:center;gap:.3rem;">
+          <span class="stars">★★★★☆</span>
+          <span style="font-size:.75rem;color:#fff;opacity:.9;">4.73 (4.7k+ reviews)</span>
+        </div>
+      </div>
+      <div class="course-info">
+        <p class="course-cat">Codigo</p>
+        <h3>Empezar con Vue.js</h3>
+        <div class="course-meta">
+          <div class="avatars"><span class="av"></span><span class="av"></span></div>
+          <span>📋 25 lecciones</span>
+          <span>⏱ 17h 46m</span>
+        </div>
+        <div class="course-footer">
+          <div>
+            <p class="price-old">$169.99</p>
+            <p class="price-new">$129.99</p>
+          </div>
+          <a href="#" class="btn-primary" style="font-size:.8rem;padding:.4rem .9rem;">Preview</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="testimonial">
+  <div class="dots-pattern">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="testi-avatar">
+    <svg viewBox="0 0 60 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="30" cy="28" r="22" fill="#3B82F6"/>
+      <ellipse cx="23" cy="27" rx="3" ry="3.5" fill="#1E2B4A"/>
+      <ellipse cx="37" cy="27" rx="3" ry="3.5" fill="#1E2B4A"/>
+      <path d="M23 37 Q30 42 37 37" stroke="#1E2B4A" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M10 22 Q12 6 30 5 Q48 6 50 22" fill="#1E2B4A"/>
+      <rect x="19" y="24" width="10" height="7" rx="3" stroke="white" stroke-width="1.5" fill="none"/>
+      <rect x="31" y="24" width="10" height="7" rx="3" stroke="white" stroke-width="1.5" fill="none"/>
+      <line x1="29" y1="27.5" x2="31" y2="27.5" stroke="white" stroke-width="1.5"/>
+      <path d="M38 52 Q45 48 48 56 Q40 60 35 58Z" fill="#2563EB"/>
+      <circle cx="42" cy="53" r="2" fill="white" opacity=".6"/>
+      <circle cx="46" cy="55" r="1.5" fill="white" opacity=".6"/>
+    </svg>
+  </div>
+
+  <blockquote>
+   "Lo mejor de Front Course es la variedad. ¡Puedes encontrar un curso para cualquier cosa que quieras aprender!
+   ¡Gracias, Front Course! Has reavivado mi pasión por aprender
+   y mi sueño de convertirme en desarrollador web."
+  </blockquote>
+
+  <p class="testi-name">Martin</p>
+  <p class="testi-role">Cliente Feliz</p>
+</section>
+
+<section class="cta-section">
+  <div class="cta-left">
+    <h2>Miles de expertos en todo el mundo están listos para ayudarte.</h2>
+    <p>Descubre por qué las organizaciones líderes eligen Front Course for Business como su destino para la formación de sus empleados.</p>
+
+    <h4>Más información sobre:</h4>
+    <ul>
+      <li>
+        <span class="check">✓</span>
+        Acceso ilimitado a más de 3500 cursos de primer nivel.
+      </li>
+      <li>
+        <span class="check">✓</span>
+        Contenido actualizado impartido por más de 1300 expertos, para cualquier estilo de aprendizaje.
+      </li>
+      <li>
+        <span class="check">✓</span>
+        Información práctica para el aprendizaje<span class="beta-badge">(versión beta)</span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="form-card">
+    <div class="form-banner">
+      Pruébalo gratis durante 7 días.
+      <span class="tag">Empezar con $59</span>
+    </div>
+
+    <div class="form-body">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Nombre</label>
+          <input type="text" placeholder="First name"/>
+        </div>
+        <div class="form-group">
+          <label>Apellido</label>
+          <input type="text" placeholder="Last name"/>
+        </div>
+      </div>
+
+      <div class="form-group" style="margin-bottom:1rem;">
+        <label>Email</label>
+        <input type="email" placeholder="email@site.com"/>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Contraseña</label>
+          <input type="password" placeholder="8+ characters required"/>
+        </div>
+        <div class="form-group">
+          <label>Confirmar contraseña</label>
+          <input type="password" placeholder="8+ characters required"/>
+        </div>
+      </div>
+
+      <p class="privacy-note">
+        Al enviar este formulario, he leído y acepto la
+        <a href="#">Politica de privacidad</a>
+      </p>
+
+      <div class="signup-footer">
+        <p class="login-link">¿Ya tienes una cuenta?<a href="#">Entrar</a></p>
+        <a href="#" class="btn-primary">Registrate ahora</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2024 <strong>Front Course</strong>. Todos los derechos reservados.
+</footer>
+
+</body>
+</html>
